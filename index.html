@@ -31,7 +31,7 @@
     .player {
       position: fixed;
       width: 280px;
-      height: 158px;
+      height: 280px;
       top: 72%;
       left: 50%;
       transform: translateX(-50%);
@@ -40,12 +40,12 @@
 
     #player {
       width: 280px;
-      height: 158px;
+      height: 280px;
     }
 
     #player iframe {
       width: 280px !important;
-      height: 158px !important;
+      height: 280px !important;
     }
 
     /* Falling snow */
@@ -118,13 +118,13 @@
     @media (max-width: 600px) {
       .player {
         width: 220px;
-        height: 124px;
+        height: 220px;
       }
 
       #player,
       #player iframe {
         width: 220px !important;
-        height: 124px !important;
+        height: 220px !important;
       }
     }
   </style>
@@ -148,7 +148,7 @@
     function onYouTubeIframeAPIReady() {
       ytPlayer = new YT.Player("player", {
         width: 280,
-        height: 158,
+        height: 280,
         playerVars: {
           listType: "playlist",
           list: PLAYLIST_ID,
