@@ -58,23 +58,6 @@
       z-index: 5;
     }
 
-    /* Moving sleigh */
-    .sleigh {
-      position: fixed;
-      top: 20%;
-      left: -180px;
-      font-size: 30px;
-      white-space: nowrap;
-      pointer-events: none;
-      z-index: 6;
-      animation: fly 38s linear infinite;
-    }
-
-    @keyframes fly {
-      from { transform: translateX(0); }
-      to { transform: translateX(calc(100vw + 360px)); }
-    }
-
     /* Christmas lights */
     .lights {
       position: fixed;
@@ -142,10 +125,6 @@
         width: 160px !important;
         height: 90px !important;
       }
-
-      .sleigh {
-        font-size: 23px;
-      }
     }
   </style>
 </head>
@@ -155,8 +134,6 @@
   <div class="player">
     <div id="player"></div>
   </div>
-
-  <div class="sleigh">🦌 🦌 🛷</div>
 
   <div class="lights" id="lights"></div>
 
@@ -278,11 +255,6 @@
     resizeSnow();
     drawSnow();
   </script>
-
-  <script src="https://www.youtube.com/iframe_api"></script>
-
-</body>
-</html>
 
   <script src="https://www.youtube.com/iframe_api"></script>
 
