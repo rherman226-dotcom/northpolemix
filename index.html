@@ -7,6 +7,10 @@
   <title>North Pole Mix 2026</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     html, body {
       width: 100%;
       height: 100%;
@@ -20,33 +24,41 @@
       background-position: center center;
       background-size: 100% 100%;
       background-repeat: no-repeat;
-      background-attachment: fixed;
       font-family: Arial, sans-serif;
     }
 
+    /* YouTube player */
     .player {
       position: fixed;
       width: 160px;
       height: 90px;
       top: 15px;
       right: 15px;
-      z-index: 10;
+      z-index: 20;
     }
 
     #player {
-      width: 100%;
-      height: 100%;
+      width: 160px;
+      height: 90px;
     }
 
+    #player iframe {
+      width: 160px !important;
+      height: 90px !important;
+    }
+
+    /* Falling snow */
     #snow {
       position: fixed;
-      inset: 0;
+      top: 0;
+      left: 0;
       width: 100%;
       height: 100%;
       pointer-events: none;
-      z-index: 2;
+      z-index: 5;
     }
 
+    /* Moving sleigh */
     .sleigh {
       position: fixed;
       top: 20%;
@@ -54,7 +66,7 @@
       font-size: 30px;
       white-space: nowrap;
       pointer-events: none;
-      z-index: 3;
+      z-index: 6;
       animation: fly 38s linear infinite;
     }
 
@@ -63,6 +75,7 @@
       to { transform: translateX(calc(100vw + 360px)); }
     }
 
+    /* Christmas lights */
     .lights {
       position: fixed;
       top: 0;
@@ -73,7 +86,7 @@
       justify-content: space-around;
       align-items: flex-start;
       pointer-events: none;
-      z-index: 4;
+      z-index: 10;
     }
 
     .lights span {
@@ -120,10 +133,14 @@
 
     @media (max-width: 600px) {
       .player {
-        width: 70vw;
-        height: 39.4vw;
-        max-width: 160px;
-        max-height: 90px;
+        width: 160px;
+        height: 90px;
+      }
+
+      #player,
+      #player iframe {
+        width: 160px !important;
+        height: 90px !important;
       }
 
       .sleigh {
@@ -152,8 +169,8 @@
 
     function onYouTubeIframeAPIReady() {
       ytPlayer = new YT.Player("player", {
-        width: "100%",
-        height: "100%",
+        width: 160,
+        height: 90,
         playerVars: {
           listType: "playlist",
           list: PLAYLIST_ID,
@@ -202,6 +219,7 @@
       }
     }
 
+    /* Twinkling lights */
     const lights = document.getElementById("lights");
 
     for (let i = 0; i < 40; i++) {
@@ -209,6 +227,7 @@
       lights.appendChild(bulb);
     }
 
+    /* Falling snow */
     const canvas = document.getElementById("snow");
     const ctx = canvas.getContext("2d");
 
@@ -259,6 +278,11 @@
     resizeSnow();
     drawSnow();
   </script>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+
+</body>
+</html>
 
   <script src="https://www.youtube.com/iframe_api"></script>
 
