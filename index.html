@@ -117,14 +117,14 @@
 
     @media (max-width: 600px) {
       .player {
-        width: 220px;
-        height: 220px;
+        width: 200px;
+        height: 200px;
       }
 
       #player,
       #player iframe {
-        width: 220px !important;
-        height: 220px !important;
+        width: 200px !important;
+        height: 200px !important;
       }
     }
   </style>
@@ -147,8 +147,8 @@
 
     function onYouTubeIframeAPIReady() {
       ytPlayer = new YT.Player("player", {
-        width: 280,
-        height: 280,
+        width: 240,
+        height: 240,
         playerVars: {
           listType: "playlist",
           list: PLAYLIST_ID,
