@@ -27,24 +27,21 @@
       font-family: Arial, sans-serif;
     }
 
-    /* YouTube player */
+    /* YouTube player positioned below the 2026 sign */
     .player {
       position: fixed;
-      width: 160px;
-      height: 90px;
-      top: 15px;
-      right: 15px;
+      width: 220px;
+      height: 124px;
+      top: 68%;
+      left: 50%;
+      transform: translateX(-50%);
       z-index: 20;
     }
 
-    #player {
-      width: 160px;
-      height: 90px;
-    }
-
+    #player,
     #player iframe {
-      width: 160px !important;
-      height: 90px !important;
+      width: 220px !important;
+      height: 124px !important;
     }
 
     /* Falling snow */
@@ -116,14 +113,14 @@
 
     @media (max-width: 600px) {
       .player {
-        width: 160px;
-        height: 90px;
+        width: 200px;
+        height: 113px;
       }
 
       #player,
       #player iframe {
-        width: 160px !important;
-        height: 90px !important;
+        width: 200px !important;
+        height: 113px !important;
       }
     }
   </style>
@@ -146,8 +143,8 @@
 
     function onYouTubeIframeAPIReady() {
       ytPlayer = new YT.Player("player", {
-        width: 160,
-        height: 90,
+        width: 220,
+        height: 124,
         playerVars: {
           listType: "playlist",
           list: PLAYLIST_ID,
