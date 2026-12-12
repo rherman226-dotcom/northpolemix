@@ -30,8 +30,8 @@
     /* YouTube player */
     .player {
       position: fixed;
-      width: 240px;
-      height: 240px;
+      width: 200px;
+      height: 200px;
       top: 72%;
       left: 50%;
       transform: translateX(-50%);
@@ -39,13 +39,13 @@
     }
 
     #player {
-      width: 240px;
-      height: 240px;
+      width: 200px;
+      height: 200px;
     }
 
     #player iframe {
-      width: 240px !important;
-      height: 240px !important;
+      width: 200px !important;
+      height: 200px !important;
     }
 
     /* Falling snow */
@@ -114,19 +114,6 @@
         filter: brightness(1.8);
       }
     }
-
-    @media (max-width: 600px) {
-      .player {
-        width: 200px;
-        height: 200px;
-      }
-
-      #player,
-      #player iframe {
-        width: 200px !important;
-        height: 200px !important;
-      }
-    }
   </style>
 </head>
 
@@ -147,8 +134,8 @@
 
     function onYouTubeIframeAPIReady() {
       ytPlayer = new YT.Player("player", {
-        width: 240,
-        height: 240,
+        width: 200,
+        height: 200,
         playerVars: {
           listType: "playlist",
           list: PLAYLIST_ID,
